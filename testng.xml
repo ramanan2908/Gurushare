@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AutomationSuite" parallel="tests" thread-count="3">
+
+    <parameter name="baseurl" value="https://www.tutorialspoint.com/selenium/practice/selenium_automation_practice.php"></parameter>
+
+    <test name="Practice">
+        <groups>
+            <run>
+                <include name="sanity"></include>
+                <include name="smoke"></include>
+            </run>
+        </groups>
+        <classes>
+            <class name="TestClass.TutorialPractice"></class>
+        </classes>
+
+
+    </test>
+
+</suite>
